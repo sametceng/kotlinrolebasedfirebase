@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1031278374681",
+    "project_id": "rolebasedfirebase",
+    "storage_bucket": "rolebasedfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031278374681:android:a6e68db029dad6ac569f88",
+        "android_client_info": {
+          "package_name": "com.example.rolebasedfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbGiPCPo1BNo4IMxwk_GGGtRWzFhisFcA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
